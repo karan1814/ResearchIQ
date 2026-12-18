@@ -53,8 +53,8 @@ async def upload_pdf(file: UploadFile = File(...), db: Session = Depends(get_db)
         paper.page_count = metadata["page_count"]
         paper.title = metadata.get("title") or paper.title
         paper.authors = metadata.get("author") or None
-        paper.source = metadata.get("subject") or None
-        paper.abstract = metadata.get("keywords") or None
+        paper.source = metadata.get("source") or None
+        paper.abstract = metadata.get("abstract") or None
         for index, (chunk, vector) in enumerate(zip(chunks, vectors)):
             db.add(PaperChunk(paper_id=paper.id, chunk_index=index, content=chunk.text, page_start=chunk.page_start, page_end=chunk.page_end, character_count=len(chunk.text), embedding=vector))
         paper.processing_status = "completed"

@@ -13,4 +13,4 @@ Run backend checks from `backend`: `python -m pytest -q`. Build the UI from `fro
 - Empty-scope chat returns the explicit insufficient-evidence response.
 - Frontend `npm run build` succeeds.
 
-Not verified: OpenAI-backed answers and summaries (no API key configured), user-facing browser workflow, persistence across an application restart, and GitHub push. Do not represent these as complete verification.
+Not verified: OpenAI-backed answers and summaries (no API key configured), user-facing browser workflow, and persistence across an application restart. Do not represent these as complete verification.

@@ -11,4 +11,5 @@
 - Started the dedicated PostgreSQL 17/pgvector container on port 5433 and applied Alembic revisions `0001_initial` and `0002_message_sources`; verified tables, vector 1.0.0, and migration state.
 - Backend tests: 2 passed. Python compilation passed. Frontend production build passed.
 - API health and live paper statistics passed. A temporary 15-page academic PDF completed extraction and embedding; semantic search returned relevant page-aware passages. The temporary PDF and test conversation were deleted; no test papers or conversations remain.
-- Verified the no-evidence chat response. OpenAI answer generation and summaries still need a valid API key. Complete browser-level verification and a GitHub push are not yet confirmed.
+- Verified the no-evidence chat response. OpenAI answer generation and summaries still need a valid API key. Complete browser-level verification and persistence after a full restart are not yet confirmed.
+- Created root commit `1000cf4` on `main` and pushed it to `origin/main`.
